@@ -1,0 +1,18 @@
+This repository has three parts under three licences.
+
+1. The model (downloaded into model/ by run.sh setup)  -  Microsoft BitNet b1.58 2B4T weights (re-packed for the
+   Nantiro engine) and its tokenizer.
+   MIT License, Copyright (c) Microsoft Corporation.
+   Full text: model/LICENSE after setup (copied from https://huggingface.co/microsoft/bitnet-b1.58-2B-4T).
+
+2. mac/, assets/ and the engine binary  -  the Nantiro engine (mac/bitnet, downloaded by run.sh setup and attached
+   to the GitHub release), the launcher (mac/chat.sh), the NANTIRO chat app (mac/app/), the speed test
+   (mac/speed.sh, mac/speed/) and the speed chart.
+   PolyForm Noncommercial License 1.0.0  -  https://polyformproject.org/licenses/noncommercial/1.0.0
+   Full text: mac/LICENSE-PolyForm-Noncommercial-1.0.0.md
+   Required Notice: Copyright (c) 2026 Nantiro (https://nantiro.com)
+   Free for personal use, research, education and other noncommercial purposes.
+   For commercial use of the Nantiro engine or launcher, please contact Nantiro (https://nantiro.com).
+
+3. run.sh, reference/, tests/ and tools/  -  the tests, the float64 reference and the bitnet.cpp tools.
+   MIT License, Copyright (c) 2026 Nantiro. Full text: LICENSE-MIT

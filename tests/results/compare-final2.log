@@ -1,0 +1,91 @@
+chat-1: ours generated 128 tokens in 7.4s
+chat-1: bitnet generated 128 tokens in 7.0s
+chat-1: R64 check of ours took 12.7s
+chat-1: ours matches R64 for 128/128 tokens
+chat-1: R64 check of bitnet took 6.1s
+chat-1: bitnet matches R64 for 33/128 tokens (diff at 33, R64 margin 0.17233)
+chat-2: ours generated 128 tokens in 6.8s
+chat-2: bitnet generated 128 tokens in 6.9s
+chat-2: R64 check of ours took 12.0s
+chat-2: ours matches R64 for 128/128 tokens
+chat-2: R64 check of bitnet took 5.1s
+chat-2: bitnet matches R64 for 46/128 tokens (diff at 46, R64 margin 0.03627)
+chat-3: ours generated 128 tokens in 6.8s
+chat-3: bitnet generated 128 tokens in 6.9s
+chat-3: R64 check of ours took 11.8s
+chat-3: ours matches R64 for 128/128 tokens
+chat-3: R64 check of bitnet took 4.9s
+chat-3: bitnet matches R64 for 70/128 tokens (diff at 70, R64 margin 0.07088)
+chat-4: ours generated 128 tokens in 6.5s
+chat-4: bitnet generated 128 tokens in 6.9s
+chat-4: R64 check of ours took 11.7s
+chat-4: ours matches R64 for 128/128 tokens
+chat-4: R64 check of bitnet took 6.0s
+chat-4: bitnet matches R64 for 32/128 tokens (diff at 32, R64 margin 0.06918)
+code-1: ours generated 128 tokens in 6.7s
+code-1: bitnet generated 128 tokens in 7.0s
+code-1: R64 check of ours took 12.4s
+code-1: ours matches R64 for 128/128 tokens
+code-1: R64 check of bitnet took 5.0s
+code-1: bitnet matches R64 for 0/128 tokens (diff at 0, R64 margin 0.12735)
+code-2: ours generated 128 tokens in 6.4s
+code-2: bitnet generated 128 tokens in 6.9s
+code-2: R64 check of ours took 12.4s
+code-2: ours matches R64 for 128/128 tokens
+code-2: bitnet matches R64 for 128/128 tokens
+math-1: ours generated 128 tokens in 6.4s
+math-1: bitnet generated 128 tokens in 7.0s
+math-1: R64 check of ours took 12.5s
+math-1: ours matches R64 for 128/128 tokens
+math-1: R64 check of bitnet took 5.1s
+math-1: bitnet matches R64 for 17/128 tokens (diff at 17, R64 margin 0.03324)
+math-2: ours generated 128 tokens in 6.6s
+math-2: bitnet generated 128 tokens in 7.1s
+math-2: R64 check of ours took 12.4s
+math-2: ours matches R64 for 128/128 tokens
+math-2: R64 check of bitnet took 4.9s
+math-2: bitnet matches R64 for 72/128 tokens (diff at 72, R64 margin 0.16146)
+text-1: ours generated 128 tokens in 6.5s
+text-1: bitnet generated 128 tokens in 6.8s
+text-1: R64 check of ours took 12.2s
+text-1: ours matches R64 for 128/128 tokens
+text-1: R64 check of bitnet took 4.9s
+text-1: bitnet matches R64 for 32/128 tokens (diff at 32, R64 margin 0.22057)
+text-2: ours generated 128 tokens in 6.6s
+text-2: bitnet generated 128 tokens in 6.7s
+text-2: R64 check of ours took 13.9s
+text-2: ours matches R64 for 128/128 tokens
+text-2: bitnet matches R64 for 128/128 tokens
+text-3: ours generated 128 tokens in 6.7s
+text-3: bitnet generated 128 tokens in 7.9s
+text-3: R64 check of ours took 12.3s
+text-3: ours matches R64 for 128/128 tokens
+text-3: R64 check of bitnet took 4.8s
+text-3: bitnet matches R64 for 65/128 tokens (diff at 65, R64 margin 0.00575)
+text-4: ours generated 128 tokens in 6.7s
+text-4: bitnet generated 128 tokens in 6.9s
+text-4: R64 check of ours took 12.2s
+text-4: ours matches R64 for 128/128 tokens
+text-4: R64 check of bitnet took 4.8s
+text-4: bitnet matches R64 for 18/128 tokens (diff at 18, R64 margin 0.03677)
+long-1: ours generated 128 tokens in 10.0s
+long-1: bitnet generated 128 tokens in 23.4s
+long-1: R64 check of ours took 22.6s
+long-1: ours matches R64 for 128/128 tokens
+long-1: R64 check of bitnet took 15.3s
+long-1: bitnet matches R64 for 4/128 tokens (diff at 4, R64 margin 0.06001)
+
+SUMMARY (tokens matching R64 before first difference)
+chat-1 {'ours': '128/128', 'bitnet': '33/128'} ours==bitnet prefix: 33
+chat-2 {'ours': '128/128', 'bitnet': '46/128'} ours==bitnet prefix: 46
+chat-3 {'ours': '128/128', 'bitnet': '70/128'} ours==bitnet prefix: 70
+chat-4 {'ours': '128/128', 'bitnet': '32/128'} ours==bitnet prefix: 32
+code-1 {'ours': '128/128', 'bitnet': '0/128'} ours==bitnet prefix: 0
+code-2 {'ours': '128/128', 'bitnet': '128/128'} ours==bitnet prefix: 128
+math-1 {'ours': '128/128', 'bitnet': '17/128'} ours==bitnet prefix: 17
+math-2 {'ours': '128/128', 'bitnet': '72/128'} ours==bitnet prefix: 72
+text-1 {'ours': '128/128', 'bitnet': '32/128'} ours==bitnet prefix: 32
+text-2 {'ours': '128/128', 'bitnet': '128/128'} ours==bitnet prefix: 128
+text-3 {'ours': '128/128', 'bitnet': '65/128'} ours==bitnet prefix: 65
+text-4 {'ours': '128/128', 'bitnet': '18/128'} ours==bitnet prefix: 18
+long-1 {'ours': '128/128', 'bitnet': '4/128'} ours==bitnet prefix: 4

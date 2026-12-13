@@ -1,0 +1,14 @@
+# downloaded by run.sh (engine binary and weights come from Hugging Face / the GitHub Release, not from git)
+/mac/bitnet
+/model
+/models
+# built by run.sh baseline (Microsoft's bitnet.cpp, not ours)
+/bitnet-0310
+/build
+# local results
+/mac/speed-result-*.txt
+/tests/results/bench.json
+/tests/results/compare.json
+__pycache__/
+*.part
+.DS_Store

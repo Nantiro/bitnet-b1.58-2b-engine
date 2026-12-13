@@ -1,0 +1,12 @@
+short run 1 (load 2.28): ours 71.22 tok/s (prefill 18.8), bitnet 30.17 tok/s (prefill 42.9), bitnet_q6k 37.16 tok/s (prefill 44.7)
+short run 2 (load 2.42): ours 83.10 tok/s (prefill 154.3), bitnet 30.39 tok/s (prefill 41.0), bitnet_q6k 36.94 tok/s (prefill 44.6)
+short run 3 (load 2.81): ours 82.92 tok/s (prefill 161.6), bitnet 29.85 tok/s (prefill 43.2), bitnet_q6k 37.22 tok/s (prefill 44.2)
+short run 4 (load 3.15): ours 81.70 tok/s (prefill 23.6), bitnet 30.51 tok/s (prefill 38.7), bitnet_q6k 36.83 tok/s (prefill 44.2)
+short run 5 (load 3.12): ours 82.20 tok/s (prefill 160.2), bitnet 30.44 tok/s (prefill 15.3), bitnet_q6k 37.00 tok/s (prefill 44.8)
+short: decode median ours 82.20 vs bitnet.cpp 30.39 -> 2.70x; prefill 154.3 vs 41.0 -> 3.76x; vs bitnet.cpp Q6_K head 37.00 -> 2.22x
+long run 1 (load 3.68): ours 59.12 tok/s (prefill 233.4), bitnet 27.86 tok/s (prefill 186.8), bitnet_q6k 32.95 tok/s (prefill 187.8)
+long run 2 (load 3.75): ours 61.82 tok/s (prefill 235.3), bitnet 27.83 tok/s (prefill 185.4), bitnet_q6k 32.91 tok/s (prefill 189.0)
+long run 3 (load 4.06): ours 59.36 tok/s (prefill 228.7), bitnet 27.57 tok/s (prefill 187.9), bitnet_q6k 32.97 tok/s (prefill 188.8)
+long run 4 (load 4.33): ours 59.15 tok/s (prefill 239.3), bitnet 27.62 tok/s (prefill 182.3), bitnet_q6k 32.95 tok/s (prefill 186.2)
+long run 5 (load 4.56): ours 61.65 tok/s (prefill 235.4), bitnet 27.80 tok/s (prefill 188.4), bitnet_q6k 33.05 tok/s (prefill 188.5)
+long: decode median ours 59.36 vs bitnet.cpp 27.80 -> 2.14x; prefill 235.3 vs 186.8 -> 1.26x; vs bitnet.cpp Q6_K head 32.95 -> 1.80x

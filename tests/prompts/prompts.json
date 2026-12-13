@@ -1,0 +1,54 @@
+{
+ "chat-1": {
+  "text": "User: What is the capital of France?<|eot_id|>Assistant: ",
+  "n": 14
+ },
+ "chat-2": {
+  "text": "User: Explain photosynthesis in simple words.<|eot_id|>Assistant: ",
+  "n": 14
+ },
+ "chat-3": {
+  "text": "User: Write a short poem about the ocean.<|eot_id|>Assistant: ",
+  "n": 15
+ },
+ "chat-4": {
+  "text": "User: Give me three tips for learning a new language.<|eot_id|>Assistant: ",
+  "n": 17
+ },
+ "code-1": {
+  "text": "User: Write a Python function that checks if a number is prime.<|eot_id|>Assistant: ",
+  "n": 19
+ },
+ "code-2": {
+  "text": "User: What is a hash table? Explain with an example.<|eot_id|>Assistant: ",
+  "n": 18
+ },
+ "math-1": {
+  "text": "User: What is 17 multiplied by 23? Show your steps.<|eot_id|>Assistant: ",
+  "n": 20
+ },
+ "math-2": {
+  "text": "User: Solve for x: 3x + 5 = 20.<|eot_id|>Assistant: ",
+  "n": 21
+ },
+ "text-1": {
+  "text": "The history of the Roman Empire",
+  "n": 7
+ },
+ "text-2": {
+  "text": "Once upon a time, in a small village,",
+  "n": 11
+ },
+ "text-3": {
+  "text": "Machine learning is a field of",
+  "n": 7
+ },
+ "text-4": {
+  "text": "The three most important inventions of the twentieth century were",
+  "n": 11
+ },
+ "long-1": {
+  "text": "User: Water moves through our planet in a cycle that has no beginning and no end. The sun heats the surface of oceans, lakes and rivers, and some of that water turns into vapour and rises into the air. Plants add more vapour through their leaves, a process called transpiration. As the warm, moist air rises it cools, and the vapour condenses on tiny particles of dust and salt to form clouds. When the droplets in a cloud grow large enough, they fall back to the ground as rain, snow, sleet or hail. Some of this water soaks into the soil and becomes groundwater, which can stay underground for thousands of years before it reaches a spring or a well. Some runs over the land as streams and rivers and eventually returns to the sea. Snow that falls on high mountains may be stored in glaciers for a very long time, and in spring the melting snow feeds rivers that farmers depend on for their fields.\n\nEnergy from the sun drives the whole cycle, and the same energy can be collected to make electricity. A solar panel is made of many cells of silicon, a material that releases electrons when light strikes it. Metal contacts on the cell collect these electrons and send them through a wire as an electric current. A single cell produces only a small voltage, so dozens of cells are joined together in a panel, and many panels are joined together in an array. Because the panels produce direct current, an inverter changes it into alternating current that can be used in homes or sent to the grid. The amount of power a panel makes depends on the angle of the sun, the temperature, clouds, dust and shade. Engineers therefore tilt panels toward the sun and sometimes mount them on frames that follow the sun across the sky during the day.\n\nStoring energy is the hardest part of using sunlight, because the sun does not shine at night and the weather changes from day to day. Batteries can store electricity for a few hours. Large reservoirs can store energy for longer: when there is extra power, water is pumped uphill, and when power is needed the water flows down through turbines. In this way the water cycle and solar energy meet again, since the reservoirs are filled by rain and snow that the sun lifted from the sea. Scientists are also studying ways to turn extra electricity into hydrogen, which can be stored in tanks and burned or used in fuel cells later. Each method has costs and benefits, and many countries are building a mix of them so that clean power is available at every hour of the day.\n\nCities also change how water moves. Roofs, roads and car parks stop rain from soaking into the ground, so after a storm the water rushes into drains and rivers all at once, which can cause floods. Some cities now build green roofs, parks and special pavements that let rain sink into the soil slowly. Trees along streets give shade, cool the air through transpiration and hold soil in place with their roots. Ponds and wetlands at the edge of a city can store flood water and clean it before it reaches the river. Planners who understand the water cycle can design neighbourhoods that are cooler in summer, safer during storms and better for the plants and animals that share the city with people.\n\nSummarise the main ideas of this text in a few sentences, and explain how the water cycle and solar energy are connected.<|eot_id|>Assistant: ",
+  "n": 688
+ }
+}
